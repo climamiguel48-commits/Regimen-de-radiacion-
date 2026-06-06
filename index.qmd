@@ -1,0 +1,555 @@
+---
+title: "Régimen de Radiación Solar"
+subtitle: ""
+author: "Prof. Miguel Silva"   
+format: 
+  revealjs:
+    fontsize: 2em
+    theme: white
+    transition: slide
+    slide-number: true
+    highlight-style: github
+    chalkboard: true
+---
+
+## Contenido
+
+-   Definición e importancia de la radiación solar
+
+-   Características importantes del régimen de radiación solar
+
+-   Factores que afectan la radiación recibida en la superficie terrestre (radiación solar global)
+
+-   Comparación de patrones de radiación solar global de las zonas extratropicales e intertropicales
+
+-   Principales características del régimen de radiación solar en  Venezuela. Implicaciones agrícolas
+
+-   Estimación de producción potencial de materia seca y de la eficiencia de uso de radiación
+
+
+------------------------------------------------------------------------
+
+### Definición e importancia de la radiación solar  
+
+La radiación emitida por el sol, es la principal fuente de energía de la Tierra, utilizada en procesos fundamentales que en ella ocurren:
+
+![](definicion.png)
+
+------------------------------------------------------------------------
+
+Los datos y la información de radiación solar global son necesarios en los estudios que se realizan en las áreas agrícola y ambiental, tales como (Oesterle, 2001; Yang et al, 2001):
+
+-  Estimación de rendimiento en cultivos, demanda de agua y ecosistemas naturales
+-  Estimación del balance energético en ecosistemas y animales
+-  Simulación de crecimiento de cultivos y erosión
+-  Modelaje de la circulación general de la atmósfera
+-  Diseño, orientación y selección de edificaciones
+-  Captación y uso de energía solar
+
+------------------------------------------------------------------------
+
+### Terminología básica utilizada en radiación
+
+El término **radiación** se utiliza para referirse a: una forma de energía, un proceso, o una cantidad de energía(OMM, 2008).
+
+La radiación es una forma de energía, conocida como **energía radiante**
+
+La radiación es el **proceso** por el cual todos los cuerpos con una temperatura superior al cero absoluto (0ºK ó -273.15ºC), emiten energía. (Lowry, 1967).
+
+El término radiación se aplica a múltiples cantidades, como por ejemplo: energía radiante, flujo radiante, densidad de flujo radiante, entre otras. (Linacre, 1992)
+
+------------------------------------------------------------------------
+
+### Espectro electromagnético
+
+La disposición de las ondas electromagnéticas de acuerdo a su longitud de onda y/o frecuencia, conforma el espectro electromagnético. 
+
+![](Infografia-Espectro-electromagnetico.jpg)
+
+------------------------------------------------------------------------
+
+### {.center}
+
+La radiación es capaz de interactuar con la materia como **PAQUETES DE ENERGÍA O FOTONES**
+
+La energía transportada por un cuanto de energía es proporcional a su frecuencia: E = h * f,
+donde h:  Constante de Planck = 6.626 x 10 -34 J s y f  : Frecuencia (s-1)
+
+El concepto de partícula es útil cuando se trata de la comprensión de fenómenos que involucran la captación de energía y su interacción con la materia. Permite comprender el proceso de la  fotosíntesis.	(Rosenberg et al, 1983). 
+
+------------------------------------------------------------------------
+
+### Leyes de la radiación
+
+**Ley de Kirchoff**
+
+Cualquier cuerpo que recibe radiación, refleja, absorbe o transmite una fracción de esa radiación.
+
+![](1era_ley.png)
+
+------------------------------------------------------------------------
+
+### 
+
+**Ley de Planck**
+
+La densidad de flujo radiante por unidad de longitud de onda emitida por un cuerpo negro es una función su temperatura.
+
+![](Plank.png)
+
+------------------------------------------------------------------------
+
+## 
+
+**Ley de Wien**
+
+La longitud de onda a máxima emisión (λmáx) de un cuerpo negro, es una función de su temperatura absoluta.
+
+![](wien.png)
+
+------------------------------------------------------------------------
+
+##
+
+**Ley de Stephan - Boltzman**
+
+La energía emitida por un cuerpo negro es proporcional a la cuarta potencia de su temperatura absoluta.
+
+![](Boltz.png)
+
+------------------------------------------------------------------------
+
+## Curvas de radiación del sol y la tierra {.center}
+
+
+------------------------------------------------------------------------
+
+![](curvas.png)
+
+------------------------------------------------------------------------
+
+![](Ca.png)
+
+------------------------------------------------------------------------
+
+## Zona de convergencia intertropical 
+
+![](Zonas_geoastronómicas1.png)
+
+------------------------------------------------------------------------
+
+## Factores astronómicos que afectan la radiación solar recibida {.center}
+
+-  La forma de la tierra
+-  La inclinación de la Tierra con respecto al plano de la eclíptica
+-  Los movimientos de rotación y traslación de la tierra.
+
+------------------------------------------------------------------------
+
+### Características importantes del régimen de radiación solar. Duracion del día o Fotoperíodo.
+
+**Fotoperíodo**: Duración del día, tiempo que transcurre desde la salida hasta la puesta del Sol.
+El fotoperíodo (N),  puede ser estimado a partir de la fórmula (Duffie y Beckman, 1991):
+
+$$
+N = \frac{24}{\pi} H
+$$
+
+Donde:N: Fotoperíodo (horas) y H:Ángulo solar a la hora de salida o puesta del sol (radianes)
+
+$$
+H = \arccos \left[-\tan(\varphi)\tan(\delta)\right]
+$$
+
+Donde:lat: Latitud (radianes) y dec: Declinación solar (radianes)
+
+------------------------------------------------------------------------
+
+### El fotoperíodo varía con la latitud y la época del año
+
+![](Foto.png)
+
+------------------------------------------------------------------------
+
+![](angulo solar.png)
+
+------------------------------------------------------------------------
+
+### Declinación del sol (DEC, grados o radianes)
+
+Para cada día del año (d) el sol va iluminando perpendicularmente diferentes latitudes ubicadas entre el trópico de Cáncer (23.5°N) y el trópico de Capricornio (23.5°S). La declinación del sol (dec), es la latitud que está siendo iluminada perpendicularmente por los rayos solares. La siguiente fórmula permite conocer la declinación en un día particular: 
+
+$$
+\delta = 23.5 \cos \left( \frac{2 \pi (d - 172)}{365} \right)
+$$
+
+Donde: dec = declinación del sol (en grados) y d= día del año (de 1 a 365)
+
+------------------------------------------------------------------------
+
+![](movimiento.png)
+
+------------------------------------------------------------------------
+
+![](1.png)
+
+------------------------------------------------------------------------
+
+### Características importantes del régimen de radiación solar. 
+**Cantidad de radiación recibida.**
+
+![](2.png)
+
+------------------------------------------------------------------------
+
+{{< video videos/video1.mp4 >}}
+
+------------------------------------------------------------------------
+
+### Factores que afectan la radiación solar recibida en superficie
+
+![](3.png)
+
+
+------------------------------------------------------------------------
+
+### Efecto de la variación de la elevación solar sobre la Irradiancia
+
+![](4.png)
+
+------------------------------------------------------------------------
+
+![](5.png)
+
+------------------------------------------------------------------------
+
+![](6.png)
+
+------------------------------------------------------------------------
+
+![](7.png)
+
+------------------------------------------------------------------------
+
+## {.center}
+
+-  **Las formas de las curvas de Radiación extraterrestre dependen del fotoperíodo y  de la irradiancia**
+
+-  **La radiación global muestra un comportamiento bimodal  en la ZIT y unimodal en la ZET**
+
+-  **Las menores variaciones estacionales, se presentan en la ZIT**
+
+------------------------------------------------------------------------
+
+![](8.png)
+
+------------------------------------------------------------------------
+
+### Factores que afectan la radiación solar recibida en superficie
+
+-  Los componentes de la atmósfera son capaces de reflejar, absorber y dispersar energía.
+
+-  Reflexión: Proceso mediante el cual una cantidad de energía incide sobre una superficie y devuelta a la atmósfera sin que varíen sus propiedades.
+
+-  Absorción: Proceso mediante el cual la energía radiante incidente es retenida por una sustancia.
+
+-  Dispersión: Fenómeno que consiste en la desviación de las ondas electromagnéticas por el choque de éstas con partículas en suspensión y otras impurezas presentes en la atmósfera.
+
+------------------------------------------------------------------------
+
+### Calidad de  la radiación recibida.
+
+![](9.png)
+
+------------------------------------------------------------------------
+
+![](10.png)
+
+------------------------------------------------------------------------
+
+### Modificaciones cuantitativas en la radiación solar por efecto de la atmósfera
+
+![](11.png)
+
+------------------------------------------------------------------------
+
+### Radiación solar recibida en una superficie particular
+
+![](12.png)
+
+------------------------------------------------------------------------
+
+### Medición y estimación de la radiación solar global
+
+-  En las estaciones meteorológicas automáticas, la radiación solar global 
+la registra el piranómetro. 
+
+::: {layout-ncol=2}
+
+![](pyranometro.jpg)  
+
+![](pira.jpg) 
+
+:::
+
+------------------------------------------------------------------------
+
+### Además del piranómetro, pueden utilizarse otros sensores según el objetivo:
+
+| Variable | Instrumento | Uso principal |
+|---|---|---|
+| Radiación solar global | Piranómetro | Evapotranspiración y balance energético |
+| Radiación neta | Radiómetro neto | Balance de energía superficial |
+| Radiación fotosintéticamente activa, PAR | Sensor cuántico | Fotosíntesis y crecimiento vegetal |
+| Radiación directa normal | Pirheliómetro | Estudios solares y atmosféricos |
+| Radiación difusa | Piranómetro sombreado | Separación de radiación directa y difusa |
+
+------------------------------------------------------------------------
+
+### Medición y estimación actual de la radiación solar
+
+Estos sensores registran la radiación solar global incidente sobre una superficie horizontal, expresada comúnmente en Wm⁻² o acumulada como MJm⁻²día⁻¹. Antiguamente, cuando no se disponía de sensores de radiación, era común estimar la radiación solar a partir de las horas reales de sol mediante la ecuación de Ångström-Prescott (1940): 
+
+$$
+R_g = R_{ext} \left(a + b \frac{n}{N}\right)
+$$
+                                
+Donde: Rg:  Radiación solar global (MJ m-2 d-1), Rext: Radiación solar extraterrestre (MJm⁻²día⁻¹),
+n:Duración de la insolación (horas), N:Duración del fotoperíodo (horas), a y b: Coeficientes empíricos (adimensionales).
+
+Rext y el fotoperíodo, dependen de la latitud y época del año. a y b, dependen de la turbidez atmosférica y de la nubosidad. Allen et al, (1998), señalan que cuando no se dispone de los registros de Rg para estimar los valores de a y b, puede utilizarse 0.25 y 0.50.
+
+------------------------------------------------------------------------
+
+### Respecto a la RadExt: {.center}
+
+Se estima con las ecuaciones de FAO-56. Depende básicamente de latitud y día del año. FAO-56 la define como una función de la latitud, la fecha y la geometría solar; su valor diario se expresa normalmente en 
+MJm⁻²día⁻¹: 
+
+$$
+R_ext = \frac{24(60)}{\pi} G_{sc} d_r 
+\left[
+\omega_s \sin(\varphi)\sin(\delta) +
+\cos(\varphi)\cos(\delta)\sin(\omega_s)
+\right]
+$$
+
+Donde: 
+
+Rext:radiación extraterrestre diaria
+Gsc:constante solar.
+dr:distancia relativa inversa Tierra-Sol.
+ωs:ángulo horario al atardecer.
+φ:latitud en radianes.
+δ:declinación solar.
+J:día juliano, de 1 a 365 o 366.
+
+Aunque actualmente, la Rext no siempre se usa para estimar radiación solar cuando existen piranómetros o datos satelitales, sigue siendo importante como referencia física superior y como entrada de modelos agrometeorológicos.
+
+------------------------------------------------------------------------
+
+## {.center}
+
+Para aplicaciones agrícolas actuales se recomienda priorizar el siguiente orden de información:
+
+-  Usar radiación solar medida directamente por piranómetro.
+-  Si no hay medición local, usar datos de redes meteorológicas cercanas.
+-  Si no hay estaciones disponibles, utilizar productos satelitales o de reanálisis
+-  Como última alternativa, estimar la radiación solar mediante diferentes metodos 
+
+------------------------------------------------------------------------
+
+## Métodos para estimar radiación solar {#slide-radiacion .smaller}
+
+::: {.tabla-mini}
+
+| Método | Cuándo usarlo | Comentario práctico | Referencia |
+|---|---|---|---|
+| Interpolación espacial / Kriging | Cuando hay varias estaciones con piranómetro en la zona | Muy útil si existe buena densidad de estaciones. | Urraca et al. (2017) |
+| Reanálisis climático | Cuando se necesita una serie continua y espacialmente completa | Útil, pero puede presentar sesgos. | Urraca et al. (2017) |
+| Modelos de machine learning | Cuando hay suficientes datos meteorológicos para entrenar | Requieren calibración local y validación. | Urraca et al. (2017); Gürel et al. (2023); Teke et al. (2015) |
+| Modelos empíricos basados en temperatura | Cuando solo se dispone de Tmax y Tmin | Simples, pero menos precisos. | Gürel et al. (2023); Teke et al. (2015) |
+| Ångström-Prescott | Solo con heliofanía confiable | Más histórico que operativo actualmente. | Gürel et al. (2023); Teke et al. (2015) |
+| Modelos híbridos IA + optimización | Investigación avanzada | Alta precisión, mayor complejidad. | Gürel et al. (2023); Teke et al. (2015) |
+
+:::
+------------------------------------------------------------------------
+
+### Régimen de radiación en Venezuela. Implicaciones agrícolas
+
+**Fotoperíodo**
+
+-  La duración del día tiene influencia sobre especies tanto vegetales como animales.
+
+-  El Tiempo disponible para la fotosíntesis varía poco a lo largo del año.
+
+-  En el caso de especies fotoperiódicas, es recomendable:
+Seleccionar variedades con valores críticos de respuesta al fotoperíodo de acuerdo a la duración del día de la localidad, y a la época del año.
+
+-  Existen especies sensibles a pequeñas variaciones en el fotoperíodo.
+
+------------------------------------------------------------------------
+
+### El fotoperiodo esta caracterizado por: 
+
+-  Comportamiento unimodal a lo largo del ano 
+-  Maximo se presenta en junio, el dia del solsticio de verano para el hemisferio norte
+-  Minimo se presenta en diciembre, el dia del solsticio de invierno para el hemisferio norte
+-  Reducidas amplitudes anuales, inferiores a 1.4 horas
+-  Los valores son inferiores a 13 horas y se encuentran por encima de las 11 horas 
+
+------------------------------------------------------------------------
+
+![](13.png)
+
+------------------------------------------------------------------------
+
+## Efectos de la radiacion solar {.center}
+
+| Banda espectral | λ (μm) | %Rg | Efecto térmico | Efecto fotosintético | Efecto fotomorfogénico |
+|---|---:|---:|---|---|---|
+| UV | 0.30–0.40 | 3 | Poco | No | Moderado |
+| RFA (PAR) | 0.40–0.70 | 47 | Importante | Importante | Importante |
+| IRC | 0.70–3.00 | 50 | Importante | No | Importante |
+| IRI | 3.00–4.00 | — | Importante | No | Poco |
+
+------------------------------------------------------------------------
+
+![](curva_foto.png)
+
+------------------------------------------------------------------------
+
+![](planta_foto.png)
+
+------------------------------------------------------------------------
+
+### Respuesta a la floración de acuerdo al fotoperíodo
+
+| Requerimiento fotoperiódico | Grado de control | Especies |
+|---|---|---|
+| Plantas de día corto | Requerimiento absoluto | Crisantemo, café, tabaco, fresa |
+| Plantas de día corto | Requerimiento cuantitativo | Algodón, arroz, caña de azúcar |
+| Plantas de día largo | Requerimiento absoluto | Avena |
+| Plantas de día largo | Requerimiento cuantitativo | Cebada, guisantes, lechuga, trigo |
+| Plantas de día neutro o no sensibles | No aplica | Pepino, tomate, papa, frijol |
+
+------------------------------------------------------------------------
+
+### Radiación global
+
+Caracterizado por:
+
+-  Comportamiento bimodal a lo largo del año.
+
+-  El máximo ppal. generalmente se presenta en la época seca.
+
+-  El mínimo ppal. generalmente se presenta en diciembre, debido fotoperíodo e irradiancia mínimos.
+
+-  Reducidas amplitudes anuales.
+
+-  Se distinguen zonas de alta (>21MJm-2d-1), media (entre 17 y 21MJm-2d-1) y baja (< 17MJm-2d-1) Rg.
+
+-  Factores modificadores de la Rg en Vzla. son la nubosidad y la altitud.
+
+-  Toma valores positivos durante todo el año.
+
+-  Reducidas variaciones estacionales comparadas con las zonas extratropicales
+
+------------------------------------------------------------------------
+
+
+![](curvas_Rg.png)
+
+------------------------------------------------------------------------
+
+![](Rg_spatial.png)
+
+------------------------------------------------------------------------
+
+### Implicaciones agroambientales
+
+-  Energía disponible durante todo el año para la evaporación, calentamiento del aire y superficies terrestres, y para la fotosíntesis.
+
+-  Reducidas variaciones estacionales en los montos de evaporación, temperatura del aire y temperatura del suelo.
+
+-  La radiación global no impide el crecimiento vegetal, pero si define la producción potencial de materia seca.
+
+-  Si bien las variaciones de Radiación global a lo largo del año son menores que en la ZET , ellas representa diferencias en términos de producción potencial de materia seca y evaporación de agua.
+
+------------------------------------------------------------------------
+
+## {.center}
+
+![](variacion.png)
+
+------------------------------------------------------------------------
+
+## {.center}
+
+| Correspondiente al valor de (Rg) | Producción potencial de materia seca (kg-1ha-1d-1) | Evaporación equivalente (L-1ha-1d-1) |
+|---|---:|---:|
+| Más bajo del año \(14.6 \ MJm-2d-1) | 87,30 | 58.320 |
+| Más alto del año \(17.6 \ MJm-2d-1) | 104,47 | 69.790 |
+| Amplitud anual \(2.9 \\ MJm-2d-1) | 17,17 | 11.470 |
+
+------------------------------------------------------------------------
+
+![](pontencia.png)
+
+------------------------------------------------------------------------
+
+## Aplicación de la radiación global 
+
+**Producción potencial de materia seca:**
+Máxima cantidad de biomasa total que un cultivo puede generar a través de la fotosíntesis, en unas condiciones dadas de radiación global, temperatura y CO2.
+
+El término **potencial** indica el valor máximo posible de materia seca, considerando que el cultivo no tiene limitaciones de disponibilidad de agua, fertilidad, plagas y enfermedades.
+
+**Materia seca:**
+Es una medida de la masa cuando está completamente seca. En el caso de los cultivos, se refiere al peso de toda la planta (sin considerar el contenido de agua), incluyendo: raíces, hojas, tallos, flores y frutos.
+
+------------------------------------------------------------------------
+
+![](rg_por.png)
+
+------------------------------------------------------------------------
+
+![](rg_01.png)
+
+------------------------------------------------------------------------
+
+![](rg_02.png)
+
+------------------------------------------------------------------------
+
+## ¿Qué proporción de la  Radiación Solar puede utilizarse potencialmente en la fotosíntesis? {.center}
+
+------------------------------------------------------------------------
+
+![](rg_03.png)
+
+------------------------------------------------------------------------
+
+![](rg_04.png)
+
+------------------------------------------------------------------------
+
+![](rg_05.png)
+
+------------------------------------------------------------------------
+
+## {.center}
+
+La estimación de rendimientos potenciales es esencial para la planificación y la toma de decisiones ante la influencia de las condiciones climáticas. 
+
+La comparación de la producción potencial y la producción real, permite:
+
+-  Identificar ¿qué tan lejos nos encontramos del rendimiento óptimo?
+
+-  Comprender las causas que limitan la producción potencial
+
+-  Seleccionar o rechazar una variedad y/o especie a introducir.
+
+-  Identificar las áreas de mayor potencial de producción
+
+------------------------------------------------------------------------

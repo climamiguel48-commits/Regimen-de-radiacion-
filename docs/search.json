@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "index.html#contenido",
+    "href": "index.html#contenido",
+    "title": "Régimen de Radiación Solar",
+    "section": "Contenido",
+    "text": "Contenido\n\nDefinición e importancia de la radiación solar\nCaracterísticas importantes del régimen de radiación solar\nFactores que afectan la radiación recibida en la superficie terrestre (radiación solar global)\nComparación de patrones de radiación solar global de las zonas extratropicales e intertropicales\nPrincipales características del régimen de radiación solar en Venezuela. Implicaciones agrícolas\nEstimación de producción potencial de materia seca y de la eficiencia de uso de radiación"
+  },
+  {
+    "objectID": "index.html#section-2",
+    "href": "index.html#section-2",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "Ley de Wien\nLa longitud de onda a máxima emisión (λmáx) de un cuerpo negro, es una función de su temperatura absoluta."
+  },
+  {
+    "objectID": "index.html#section-3",
+    "href": "index.html#section-3",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "Ley de Stephan - Boltzman\nLa energía emitida por un cuerpo negro es proporcional a la cuarta potencia de su temperatura absoluta."
+  },
+  {
+    "objectID": "index.html#curvas-de-radiación-del-sol-y-la-tierra",
+    "href": "index.html#curvas-de-radiación-del-sol-y-la-tierra",
+    "title": "Régimen de Radiación Solar",
+    "section": "Curvas de radiación del sol y la tierra",
+    "text": "Curvas de radiación del sol y la tierra"
+  },
+  {
+    "objectID": "index.html#zona-de-convergencia-intertropical",
+    "href": "index.html#zona-de-convergencia-intertropical",
+    "title": "Régimen de Radiación Solar",
+    "section": "Zona de convergencia intertropical",
+    "text": "Zona de convergencia intertropical"
+  },
+  {
+    "objectID": "index.html#factores-astronómicos-que-afectan-la-radiación-solar-recibida",
+    "href": "index.html#factores-astronómicos-que-afectan-la-radiación-solar-recibida",
+    "title": "Régimen de Radiación Solar",
+    "section": "Factores astronómicos que afectan la radiación solar recibida",
+    "text": "Factores astronómicos que afectan la radiación solar recibida\n\nLa forma de la tierra\nLa inclinación de la Tierra con respecto al plano de la eclíptica\nLos movimientos de rotación y traslación de la tierra."
+  },
+  {
+    "objectID": "index.html#section-4",
+    "href": "index.html#section-4",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "Las formas de las curvas de Radiación extraterrestre dependen del fotoperíodo y de la irradiancia\nLa radiación global muestra un comportamiento bimodal en la ZIT y unimodal en la ZET\nLas menores variaciones estacionales, se presentan en la ZIT"
+  },
+  {
+    "objectID": "index.html#section-5",
+    "href": "index.html#section-5",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "Para aplicaciones agrícolas actuales se recomienda priorizar el siguiente orden de información:\n\nUsar radiación solar medida directamente por piranómetro.\nSi no hay medición local, usar datos de redes meteorológicas cercanas.\nSi no hay estaciones disponibles, utilizar productos satelitales o de reanálisis\nComo última alternativa, estimar la radiación solar mediante diferentes metodos"
+  },
+  {
+    "objectID": "index.html#slide-radiacion",
+    "href": "index.html#slide-radiacion",
+    "title": "Régimen de Radiación Solar",
+    "section": "Métodos para estimar radiación solar",
+    "text": "Métodos para estimar radiación solar\n\n\n\n\n\n\n\n\n\n\nMétodo\nCuándo usarlo\nComentario práctico\nReferencia\n\n\n\n\nInterpolación espacial / Kriging\nCuando hay varias estaciones con piranómetro en la zona\nMuy útil si existe buena densidad de estaciones.\nUrraca et al. (2017)\n\n\nReanálisis climático\nCuando se necesita una serie continua y espacialmente completa\nÚtil, pero puede presentar sesgos.\nUrraca et al. (2017)\n\n\nModelos de machine learning\nCuando hay suficientes datos meteorológicos para entrenar\nRequieren calibración local y validación.\nUrraca et al. (2017); Gürel et al. (2023); Teke et al. (2015)\n\n\nModelos empíricos basados en temperatura\nCuando solo se dispone de Tmax y Tmin\nSimples, pero menos precisos.\nGürel et al. (2023); Teke et al. (2015)\n\n\nÅngström-Prescott\nSolo con heliofanía confiable\nMás histórico que operativo actualmente.\nGürel et al. (2023); Teke et al. (2015)\n\n\nModelos híbridos IA + optimización\nInvestigación avanzada\nAlta precisión, mayor complejidad.\nGürel et al. (2023); Teke et al. (2015)"
+  },
+  {
+    "objectID": "index.html#efectos-de-la-radiacion-solar",
+    "href": "index.html#efectos-de-la-radiacion-solar",
+    "title": "Régimen de Radiación Solar",
+    "section": "Efectos de la radiacion solar",
+    "text": "Efectos de la radiacion solar\n\n\n\n\n\n\n\n\n\n\n\nBanda espectral\nλ (μm)\n%Rg\nEfecto térmico\nEfecto fotosintético\nEfecto fotomorfogénico\n\n\n\n\nUV\n0.30–0.40\n3\nPoco\nNo\nModerado\n\n\nRFA (PAR)\n0.40–0.70\n47\nImportante\nImportante\nImportante\n\n\nIRC\n0.70–3.00\n50\nImportante\nNo\nImportante\n\n\nIRI\n3.00–4.00\n—\nImportante\nNo\nPoco"
+  },
+  {
+    "objectID": "index.html#section-7",
+    "href": "index.html#section-7",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "Correspondiente al valor de (Rg)\nProducción potencial de materia seca (kg-1ha-1d-1)\nEvaporación equivalente (L-1ha-1d-1)\n\n\n\n\nMás bajo del año (14.6  MJm-2d-1)\n87,30\n58.320\n\n\nMás alto del año (17.6  MJm-2d-1)\n104,47\n69.790\n\n\nAmplitud anual (2.9 \\ MJm-2d-1)\n17,17\n11.470"
+  },
+  {
+    "objectID": "index.html#aplicación-de-la-radiación-global",
+    "href": "index.html#aplicación-de-la-radiación-global",
+    "title": "Régimen de Radiación Solar",
+    "section": "Aplicación de la radiación global",
+    "text": "Aplicación de la radiación global\nProducción potencial de materia seca: Máxima cantidad de biomasa total que un cultivo puede generar a través de la fotosíntesis, en unas condiciones dadas de radiación global, temperatura y CO2.\nEl término potencial indica el valor máximo posible de materia seca, considerando que el cultivo no tiene limitaciones de disponibilidad de agua, fertilidad, plagas y enfermedades.\nMateria seca: Es una medida de la masa cuando está completamente seca. En el caso de los cultivos, se refiere al peso de toda la planta (sin considerar el contenido de agua), incluyendo: raíces, hojas, tallos, flores y frutos."
+  },
+  {
+    "objectID": "index.html#qué-proporción-de-la-radiación-solar-puede-utilizarse-potencialmente-en-la-fotosíntesis",
+    "href": "index.html#qué-proporción-de-la-radiación-solar-puede-utilizarse-potencialmente-en-la-fotosíntesis",
+    "title": "Régimen de Radiación Solar",
+    "section": "¿Qué proporción de la Radiación Solar puede utilizarse potencialmente en la fotosíntesis?",
+    "text": "¿Qué proporción de la Radiación Solar puede utilizarse potencialmente en la fotosíntesis?"
+  },
+  {
+    "objectID": "index.html#section-8",
+    "href": "index.html#section-8",
+    "title": "Régimen de Radiación Solar",
+    "section": "",
+    "text": "La estimación de rendimientos potenciales es esencial para la planificación y la toma de decisiones ante la influencia de las condiciones climáticas.\nLa comparación de la producción potencial y la producción real, permite:\n\nIdentificar ¿qué tan lejos nos encontramos del rendimiento óptimo?\nComprender las causas que limitan la producción potencial\nSeleccionar o rechazar una variedad y/o especie a introducir.\nIdentificar las áreas de mayor potencial de producción"
+  }
+]

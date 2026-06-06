@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/tabby.min.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-065a5179aebd64318d7ea99d77b64a9e.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/quarto-contrib/videojs/video.min.js"></script>
+<link href="site_libs/quarto-contrib/videojs/video-js.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.25">
+
+  <meta name="author" content="Prof.&nbsp;Miguel Silva">
+  <title>Régimen de Radiación Solar</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-cb1f9a289aebaef4faceaf321097cf5d.css">
+  <link href="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Régimen de Radiación Solar</h1>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Prof.&nbsp;Miguel Silva 
+</div>
+</div>
+</div>
+
+</section>
+<section id="contenido" class="slide level2">
+<h2>Contenido</h2>
+<ul>
+<li><p>Definición e importancia de la radiación solar</p></li>
+<li><p>Características importantes del régimen de radiación solar</p></li>
+<li><p>Factores que afectan la radiación recibida en la superficie terrestre (radiación solar global)</p></li>
+<li><p>Comparación de patrones de radiación solar global de las zonas extratropicales e intertropicales</p></li>
+<li><p>Principales características del régimen de radiación solar en Venezuela. Implicaciones agrícolas</p></li>
+<li><p>Estimación de producción potencial de materia seca y de la eficiencia de uso de radiación</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="definición-e-importancia-de-la-radiación-solar">Definición e importancia de la radiación solar</h3>
+<p>La radiación emitida por el sol, es la principal fuente de energía de la Tierra, utilizada en procesos fundamentales que en ella ocurren:</p>
+
+<img data-src="definicion.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<p>Los datos y la información de radiación solar global son necesarios en los estudios que se realizan en las áreas agrícola y ambiental, tales como (Oesterle, 2001; Yang et al, 2001):</p>
+<ul>
+<li>Estimación de rendimiento en cultivos, demanda de agua y ecosistemas naturales</li>
+<li>Estimación del balance energético en ecosistemas y animales</li>
+<li>Simulación de crecimiento de cultivos y erosión</li>
+<li>Modelaje de la circulación general de la atmósfera</li>
+<li>Diseño, orientación y selección de edificaciones</li>
+<li>Captación y uso de energía solar</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="terminología-básica-utilizada-en-radiación">Terminología básica utilizada en radiación</h3>
+<p>El término <strong>radiación</strong> se utiliza para referirse a: una forma de energía, un proceso, o una cantidad de energía(OMM, 2008).</p>
+<p>La radiación es una forma de energía, conocida como <strong>energía radiante</strong></p>
+<p>La radiación es el <strong>proceso</strong> por el cual todos los cuerpos con una temperatura superior al cero absoluto (0ºK ó -273.15ºC), emiten energía. (Lowry, 1967).</p>
+<p>El término radiación se aplica a múltiples cantidades, como por ejemplo: energía radiante, flujo radiante, densidad de flujo radiante, entre otras. (Linacre, 1992)</p>
+</section>
+<section class="slide level2">
+
+<h3 id="espectro-electromagnético">Espectro electromagnético</h3>
+<p>La disposición de las ondas electromagnéticas de acuerdo a su longitud de onda y/o frecuencia, conforma el espectro electromagnético.</p>
+
+<img data-src="Infografia-Espectro-electromagnetico.jpg" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 class="center" id="section"></h3>
+<p>La radiación es capaz de interactuar con la materia como <strong>PAQUETES DE ENERGÍA O FOTONES</strong></p>
+<p>La energía transportada por un cuanto de energía es proporcional a su frecuencia: E = h * f, donde h: Constante de Planck = 6.626 x 10 -34 J s y f : Frecuencia (s-1)</p>
+<p>El concepto de partícula es útil cuando se trata de la comprensión de fenómenos que involucran la captación de energía y su interacción con la materia. Permite comprender el proceso de la fotosíntesis. (Rosenberg et al, 1983).</p>
+</section>
+<section class="slide level2">
+
+<h3 id="leyes-de-la-radiación">Leyes de la radiación</h3>
+<p><strong>Ley de Kirchoff</strong></p>
+<p>Cualquier cuerpo que recibe radiación, refleja, absorbe o transmite una fracción de esa radiación.</p>
+
+<img data-src="1era_ley.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="section-1"></h3>
+<p><strong>Ley de Planck</strong></p>
+<p>La densidad de flujo radiante por unidad de longitud de onda emitida por un cuerpo negro es una función su temperatura.</p>
+
+<img data-src="Plank.png" class="r-stretch"></section>
+<section id="section-2" class="slide level2">
+<h2></h2>
+<p><strong>Ley de Wien</strong></p>
+<p>La longitud de onda a máxima emisión (λmáx) de un cuerpo negro, es una función de su temperatura absoluta.</p>
+
+<img data-src="wien.png" class="r-stretch"></section>
+<section id="section-3" class="slide level2">
+<h2></h2>
+<p><strong>Ley de Stephan - Boltzman</strong></p>
+<p>La energía emitida por un cuerpo negro es proporcional a la cuarta potencia de su temperatura absoluta.</p>
+
+<img data-src="Boltz.png" class="r-stretch"></section>
+<section id="curvas-de-radiación-del-sol-y-la-tierra" class="slide level2 center">
+<h2>Curvas de radiación del sol y la tierra</h2>
+</section>
+<section class="slide level2">
+
+
+<img data-src="curvas.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="Ca.png" class="r-stretch"></section>
+<section id="zona-de-convergencia-intertropical" class="slide level2">
+<h2>Zona de convergencia intertropical</h2>
+
+<img data-src="Zonas_geoastronómicas1.png" class="r-stretch"></section>
+<section id="factores-astronómicos-que-afectan-la-radiación-solar-recibida" class="slide level2 center">
+<h2>Factores astronómicos que afectan la radiación solar recibida</h2>
+<ul>
+<li>La forma de la tierra</li>
+<li>La inclinación de la Tierra con respecto al plano de la eclíptica</li>
+<li>Los movimientos de rotación y traslación de la tierra.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="características-importantes-del-régimen-de-radiación-solar.-duracion-del-día-o-fotoperíodo.">Características importantes del régimen de radiación solar. Duracion del día o Fotoperíodo.</h3>
+<p><strong>Fotoperíodo</strong>: Duración del día, tiempo que transcurre desde la salida hasta la puesta del Sol. El fotoperíodo (N), puede ser estimado a partir de la fórmula (Duffie y Beckman, 1991):</p>
+<p><span class="math display">\[
+N = \frac{24}{\pi} H
+\]</span></p>
+<p>Donde:N: Fotoperíodo (horas) y H:Ángulo solar a la hora de salida o puesta del sol (radianes)</p>
+<p><span class="math display">\[
+H = \arccos \left[-\tan(\varphi)\tan(\delta)\right]
+\]</span></p>
+<p>Donde:lat: Latitud (radianes) y dec: Declinación solar (radianes)</p>
+</section>
+<section class="slide level2">
+
+<h3 id="el-fotoperíodo-varía-con-la-latitud-y-la-época-del-año">El fotoperíodo varía con la latitud y la época del año</h3>
+
+<img data-src="Foto.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="angulo solar.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="declinación-del-sol-dec-grados-o-radianes">Declinación del sol (DEC, grados o radianes)</h3>
+<p>Para cada día del año (d) el sol va iluminando perpendicularmente diferentes latitudes ubicadas entre el trópico de Cáncer (23.5°N) y el trópico de Capricornio (23.5°S). La declinación del sol (dec), es la latitud que está siendo iluminada perpendicularmente por los rayos solares. La siguiente fórmula permite conocer la declinación en un día particular:</p>
+<p><span class="math display">\[
+\delta = 23.5 \cos \left( \frac{2 \pi (d - 172)}{365} \right)
+\]</span></p>
+<p>Donde: dec = declinación del sol (en grados) y d= día del año (de 1 a 365)</p>
+</section>
+<section class="slide level2">
+
+
+<img data-src="movimiento.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="1.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="características-importantes-del-régimen-de-radiación-solar.">Características importantes del régimen de radiación solar.</h3>
+<p><strong>Cantidad de radiación recibida.</strong></p>
+
+<img data-src="2.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="videos/video1.mp4"></video>
+</section>
+<section class="slide level2">
+
+<h3 id="factores-que-afectan-la-radiación-solar-recibida-en-superficie">Factores que afectan la radiación solar recibida en superficie</h3>
+
+<img data-src="3.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="efecto-de-la-variación-de-la-elevación-solar-sobre-la-irradiancia">Efecto de la variación de la elevación solar sobre la Irradiancia</h3>
+
+<img data-src="4.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="5.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="6.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="7.png" class="r-stretch"></section>
+<section id="section-4" class="slide level2 center">
+<h2></h2>
+<ul>
+<li><p><strong>Las formas de las curvas de Radiación extraterrestre dependen del fotoperíodo y de la irradiancia</strong></p></li>
+<li><p><strong>La radiación global muestra un comportamiento bimodal en la ZIT y unimodal en la ZET</strong></p></li>
+<li><p><strong>Las menores variaciones estacionales, se presentan en la ZIT</strong></p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+
+<img data-src="8.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="factores-que-afectan-la-radiación-solar-recibida-en-superficie-1">Factores que afectan la radiación solar recibida en superficie</h3>
+<ul>
+<li><p>Los componentes de la atmósfera son capaces de reflejar, absorber y dispersar energía.</p></li>
+<li><p>Reflexión: Proceso mediante el cual una cantidad de energía incide sobre una superficie y devuelta a la atmósfera sin que varíen sus propiedades.</p></li>
+<li><p>Absorción: Proceso mediante el cual la energía radiante incidente es retenida por una sustancia.</p></li>
+<li><p>Dispersión: Fenómeno que consiste en la desviación de las ondas electromagnéticas por el choque de éstas con partículas en suspensión y otras impurezas presentes en la atmósfera.</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="calidad-de-la-radiación-recibida.">Calidad de la radiación recibida.</h3>
+
+<img data-src="9.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="10.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="modificaciones-cuantitativas-en-la-radiación-solar-por-efecto-de-la-atmósfera">Modificaciones cuantitativas en la radiación solar por efecto de la atmósfera</h3>
+
+<img data-src="11.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="radiación-solar-recibida-en-una-superficie-particular">Radiación solar recibida en una superficie particular</h3>
+
+<img data-src="12.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="medición-y-estimación-de-la-radiación-solar-global">Medición y estimación de la radiación solar global</h3>
+<ul>
+<li>En las estaciones meteorológicas automáticas, la radiación solar global la registra el piranómetro.</li>
+</ul>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img data-src="pyranometro.jpg"></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img data-src="pira.jpg"></p>
+</div>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
+<h3 id="además-del-piranómetro-pueden-utilizarse-otros-sensores-según-el-objetivo">Además del piranómetro, pueden utilizarse otros sensores según el objetivo:</h3>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Instrumento</th>
+<th>Uso principal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Radiación solar global</td>
+<td>Piranómetro</td>
+<td>Evapotranspiración y balance energético</td>
+</tr>
+<tr class="even">
+<td>Radiación neta</td>
+<td>Radiómetro neto</td>
+<td>Balance de energía superficial</td>
+</tr>
+<tr class="odd">
+<td>Radiación fotosintéticamente activa, PAR</td>
+<td>Sensor cuántico</td>
+<td>Fotosíntesis y crecimiento vegetal</td>
+</tr>
+<tr class="even">
+<td>Radiación directa normal</td>
+<td>Pirheliómetro</td>
+<td>Estudios solares y atmosféricos</td>
+</tr>
+<tr class="odd">
+<td>Radiación difusa</td>
+<td>Piranómetro sombreado</td>
+<td>Separación de radiación directa y difusa</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="slide level2">
+
+<h3 id="medición-y-estimación-actual-de-la-radiación-solar">Medición y estimación actual de la radiación solar</h3>
+<p>Estos sensores registran la radiación solar global incidente sobre una superficie horizontal, expresada comúnmente en Wm⁻² o acumulada como MJm⁻²día⁻¹. Antiguamente, cuando no se disponía de sensores de radiación, era común estimar la radiación solar a partir de las horas reales de sol mediante la ecuación de Ångström-Prescott (1940):</p>
+<p><span class="math display">\[
+R_g = R_{ext} \left(a + b \frac{n}{N}\right)
+\]</span></p>
+<p>Donde: Rg: Radiación solar global (MJ m-2 d-1), Rext: Radiación solar extraterrestre (MJm⁻²día⁻¹), n:Duración de la insolación (horas), N:Duración del fotoperíodo (horas), a y b: Coeficientes empíricos (adimensionales).</p>
+<p>Rext y el fotoperíodo, dependen de la latitud y época del año. a y b, dependen de la turbidez atmosférica y de la nubosidad. Allen et al, (1998), señalan que cuando no se dispone de los registros de Rg para estimar los valores de a y b, puede utilizarse 0.25 y 0.50.</p>
+</section>
+<section class="slide level2">
+
+<h3 class="center" id="respecto-a-la-radext">Respecto a la RadExt:</h3>
+<p>Se estima con las ecuaciones de FAO-56. Depende básicamente de latitud y día del año. FAO-56 la define como una función de la latitud, la fecha y la geometría solar; su valor diario se expresa normalmente en MJm⁻²día⁻¹:</p>
+<p><span class="math display">\[
+R_ext = \frac{24(60)}{\pi} G_{sc} d_r
+\left[
+\omega_s \sin(\varphi)\sin(\delta) +
+\cos(\varphi)\cos(\delta)\sin(\omega_s)
+\right]
+\]</span></p>
+<p>Donde:</p>
+<p>Rext:radiación extraterrestre diaria Gsc:constante solar. dr:distancia relativa inversa Tierra-Sol. ωs:ángulo horario al atardecer. φ:latitud en radianes. δ:declinación solar. J:día juliano, de 1 a 365 o 366.</p>
+<p>Aunque actualmente, la Rext no siempre se usa para estimar radiación solar cuando existen piranómetros o datos satelitales, sigue siendo importante como referencia física superior y como entrada de modelos agrometeorológicos.</p>
+</section>
+<section id="section-5" class="slide level2 center">
+<h2></h2>
+<p>Para aplicaciones agrícolas actuales se recomienda priorizar el siguiente orden de información:</p>
+<ul>
+<li>Usar radiación solar medida directamente por piranómetro.</li>
+<li>Si no hay medición local, usar datos de redes meteorológicas cercanas.</li>
+<li>Si no hay estaciones disponibles, utilizar productos satelitales o de reanálisis</li>
+<li>Como última alternativa, estimar la radiación solar mediante diferentes metodos</li>
+</ul>
+</section>
+<section id="slide-radiacion" class="slide level2 smaller">
+<h2>Métodos para estimar radiación solar</h2>
+<div class="tabla-mini">
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Método</th>
+<th>Cuándo usarlo</th>
+<th>Comentario práctico</th>
+<th>Referencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interpolación espacial / Kriging</td>
+<td>Cuando hay varias estaciones con piranómetro en la zona</td>
+<td>Muy útil si existe buena densidad de estaciones.</td>
+<td>Urraca et al.&nbsp;(2017)</td>
+</tr>
+<tr class="even">
+<td>Reanálisis climático</td>
+<td>Cuando se necesita una serie continua y espacialmente completa</td>
+<td>Útil, pero puede presentar sesgos.</td>
+<td>Urraca et al.&nbsp;(2017)</td>
+</tr>
+<tr class="odd">
+<td>Modelos de machine learning</td>
+<td>Cuando hay suficientes datos meteorológicos para entrenar</td>
+<td>Requieren calibración local y validación.</td>
+<td>Urraca et al.&nbsp;(2017); Gürel et al.&nbsp;(2023); Teke et al.&nbsp;(2015)</td>
+</tr>
+<tr class="even">
+<td>Modelos empíricos basados en temperatura</td>
+<td>Cuando solo se dispone de Tmax y Tmin</td>
+<td>Simples, pero menos precisos.</td>
+<td>Gürel et al.&nbsp;(2023); Teke et al.&nbsp;(2015)</td>
+</tr>
+<tr class="odd">
+<td>Ångström-Prescott</td>
+<td>Solo con heliofanía confiable</td>
+<td>Más histórico que operativo actualmente.</td>
+<td>Gürel et al.&nbsp;(2023); Teke et al.&nbsp;(2015)</td>
+</tr>
+<tr class="even">
+<td>Modelos híbridos IA + optimización</td>
+<td>Investigación avanzada</td>
+<td>Alta precisión, mayor complejidad.</td>
+<td>Gürel et al.&nbsp;(2023); Teke et al.&nbsp;(2015)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="slide level2">
+
+<h3 id="régimen-de-radiación-en-venezuela.-implicaciones-agrícolas">Régimen de radiación en Venezuela. Implicaciones agrícolas</h3>
+<p><strong>Fotoperíodo</strong></p>
+<ul>
+<li><p>La duración del día tiene influencia sobre especies tanto vegetales como animales.</p></li>
+<li><p>El Tiempo disponible para la fotosíntesis varía poco a lo largo del año.</p></li>
+<li><p>En el caso de especies fotoperiódicas, es recomendable: Seleccionar variedades con valores críticos de respuesta al fotoperíodo de acuerdo a la duración del día de la localidad, y a la época del año.</p></li>
+<li><p>Existen especies sensibles a pequeñas variaciones en el fotoperíodo.</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="el-fotoperiodo-esta-caracterizado-por">El fotoperiodo esta caracterizado por:</h3>
+<ul>
+<li>Comportamiento unimodal a lo largo del ano</li>
+<li>Maximo se presenta en junio, el dia del solsticio de verano para el hemisferio norte</li>
+<li>Minimo se presenta en diciembre, el dia del solsticio de invierno para el hemisferio norte</li>
+<li>Reducidas amplitudes anuales, inferiores a 1.4 horas</li>
+<li>Los valores son inferiores a 13 horas y se encuentran por encima de las 11 horas</li>
+</ul>
+</section>
+<section class="slide level2">
+
+
+<img data-src="13.png" class="r-stretch"></section>
+<section id="efectos-de-la-radiacion-solar" class="slide level2 center">
+<h2>Efectos de la radiacion solar</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Banda espectral</th>
+<th style="text-align: right;">λ (μm)</th>
+<th style="text-align: right;">%Rg</th>
+<th>Efecto térmico</th>
+<th>Efecto fotosintético</th>
+<th>Efecto fotomorfogénico</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>UV</td>
+<td style="text-align: right;">0.30–0.40</td>
+<td style="text-align: right;">3</td>
+<td>Poco</td>
+<td>No</td>
+<td>Moderado</td>
+</tr>
+<tr class="even">
+<td>RFA (PAR)</td>
+<td style="text-align: right;">0.40–0.70</td>
+<td style="text-align: right;">47</td>
+<td>Importante</td>
+<td>Importante</td>
+<td>Importante</td>
+</tr>
+<tr class="odd">
+<td>IRC</td>
+<td style="text-align: right;">0.70–3.00</td>
+<td style="text-align: right;">50</td>
+<td>Importante</td>
+<td>No</td>
+<td>Importante</td>
+</tr>
+<tr class="even">
+<td>IRI</td>
+<td style="text-align: right;">3.00–4.00</td>
+<td style="text-align: right;">—</td>
+<td>Importante</td>
+<td>No</td>
+<td>Poco</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="slide level2">
+
+
+<img data-src="curva_foto.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="planta_foto.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="respuesta-a-la-floración-de-acuerdo-al-fotoperíodo">Respuesta a la floración de acuerdo al fotoperíodo</h3>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Requerimiento fotoperiódico</th>
+<th>Grado de control</th>
+<th>Especies</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plantas de día corto</td>
+<td>Requerimiento absoluto</td>
+<td>Crisantemo, café, tabaco, fresa</td>
+</tr>
+<tr class="even">
+<td>Plantas de día corto</td>
+<td>Requerimiento cuantitativo</td>
+<td>Algodón, arroz, caña de azúcar</td>
+</tr>
+<tr class="odd">
+<td>Plantas de día largo</td>
+<td>Requerimiento absoluto</td>
+<td>Avena</td>
+</tr>
+<tr class="even">
+<td>Plantas de día largo</td>
+<td>Requerimiento cuantitativo</td>
+<td>Cebada, guisantes, lechuga, trigo</td>
+</tr>
+<tr class="odd">
+<td>Plantas de día neutro o no sensibles</td>
+<td>No aplica</td>
+<td>Pepino, tomate, papa, frijol</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="slide level2">
+
+<h3 id="radiación-global">Radiación global</h3>
+<p>Caracterizado por:</p>
+<ul>
+<li><p>Comportamiento bimodal a lo largo del año.</p></li>
+<li><p>El máximo ppal. generalmente se presenta en la época seca.</p></li>
+<li><p>El mínimo ppal. generalmente se presenta en diciembre, debido fotoperíodo e irradiancia mínimos.</p></li>
+<li><p>Reducidas amplitudes anuales.</p></li>
+<li><p>Se distinguen zonas de alta (&gt;21MJm-2d-1), media (entre 17 y 21MJm-2d-1) y baja (&lt; 17MJm-2d-1) Rg.</p></li>
+<li><p>Factores modificadores de la Rg en Vzla. son la nubosidad y la altitud.</p></li>
+<li><p>Toma valores positivos durante todo el año.</p></li>
+<li><p>Reducidas variaciones estacionales comparadas con las zonas extratropicales</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+
+<img data-src="curvas_Rg.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="Rg_spatial.png" class="r-stretch"></section>
+<section class="slide level2">
+
+<h3 id="implicaciones-agroambientales">Implicaciones agroambientales</h3>
+<ul>
+<li><p>Energía disponible durante todo el año para la evaporación, calentamiento del aire y superficies terrestres, y para la fotosíntesis.</p></li>
+<li><p>Reducidas variaciones estacionales en los montos de evaporación, temperatura del aire y temperatura del suelo.</p></li>
+<li><p>La radiación global no impide el crecimiento vegetal, pero si define la producción potencial de materia seca.</p></li>
+<li><p>Si bien las variaciones de Radiación global a lo largo del año son menores que en la ZET , ellas representa diferencias en términos de producción potencial de materia seca y evaporación de agua.</p></li>
+</ul>
+</section>
+<section id="section-6" class="slide level2 center">
+<h2></h2>
+
+<img data-src="variacion.png" class="r-stretch"></section>
+<section id="section-7" class="slide level2 center">
+<h2></h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Correspondiente al valor de (Rg)</th>
+<th style="text-align: right;">Producción potencial de materia seca (kg-1ha-1d-1)</th>
+<th style="text-align: right;">Evaporación equivalente (L-1ha-1d-1)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Más bajo del año (14.6 &nbsp;MJm-2d-1)</td>
+<td style="text-align: right;">87,30</td>
+<td style="text-align: right;">58.320</td>
+</tr>
+<tr class="even">
+<td>Más alto del año (17.6 &nbsp;MJm-2d-1)</td>
+<td style="text-align: right;">104,47</td>
+<td style="text-align: right;">69.790</td>
+</tr>
+<tr class="odd">
+<td>Amplitud anual (2.9 \ MJm-2d-1)</td>
+<td style="text-align: right;">17,17</td>
+<td style="text-align: right;">11.470</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="slide level2">
+
+
+<img data-src="pontencia.png" class="r-stretch"></section>
+<section id="aplicación-de-la-radiación-global" class="slide level2">
+<h2>Aplicación de la radiación global</h2>
+<p><strong>Producción potencial de materia seca:</strong> Máxima cantidad de biomasa total que un cultivo puede generar a través de la fotosíntesis, en unas condiciones dadas de radiación global, temperatura y CO2.</p>
+<p>El término <strong>potencial</strong> indica el valor máximo posible de materia seca, considerando que el cultivo no tiene limitaciones de disponibilidad de agua, fertilidad, plagas y enfermedades.</p>
+<p><strong>Materia seca:</strong> Es una medida de la masa cuando está completamente seca. En el caso de los cultivos, se refiere al peso de toda la planta (sin considerar el contenido de agua), incluyendo: raíces, hojas, tallos, flores y frutos.</p>
+</section>
+<section class="slide level2">
+
+
+<img data-src="rg_por.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="rg_01.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="rg_02.png" class="r-stretch"></section>
+<section id="qué-proporción-de-la-radiación-solar-puede-utilizarse-potencialmente-en-la-fotosíntesis" class="slide level2 center">
+<h2>¿Qué proporción de la Radiación Solar puede utilizarse potencialmente en la fotosíntesis?</h2>
+</section>
+<section class="slide level2">
+
+
+<img data-src="rg_03.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="rg_04.png" class="r-stretch"></section>
+<section class="slide level2">
+
+
+<img data-src="rg_05.png" class="r-stretch"></section>
+<section id="section-8" class="slide level2 center">
+<h2></h2>
+<p>La estimación de rendimientos potenciales es esencial para la planificación y la toma de decisiones ante la influencia de las condiciones climáticas.</p>
+<p>La comparación de la producción potencial y la producción real, permite:</p>
+<ul>
+<li><p>Identificar ¿qué tan lejos nos encontramos del rendimiento óptimo?</p></li>
+<li><p>Comprender las causas que limitan la producción potencial</p></li>
+<li><p>Seleccionar o rechazar una variedad y/o especie a introducir.</p></li>
+<li><p>Identificar las áreas de mayor potencial de producción</p></li>
+</ul>
+</section>
+<section class="slide level2">
+
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script>videojs(video_shortcode_videojs_video1);</script>
+    
+
+</body></html>
